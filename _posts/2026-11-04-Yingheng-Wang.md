@@ -3,7 +3,7 @@ layout: post
 title: "Yingheng Wang -- Knowledge-centric AI for Scientific Discovery"
 ---
 
-{% include youtubePlayer.html yturl="" %}
+[CICS event page](https://www.cics.umass.edu/events/machine-learning-and-friends-lunch-yingheng-wang)
 
 ## Bio
 

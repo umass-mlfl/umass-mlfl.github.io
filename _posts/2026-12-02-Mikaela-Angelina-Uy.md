@@ -3,7 +3,7 @@ layout: post
 title: "Mikaela Angelina Uy -- Task-Ready 3D Structure for Physical Intelligence"
 ---
 
-{% include youtubePlayer.html yturl="" %}
+[CICS event page](https://www.cics.umass.edu/events/mlfl-mikaela-angelina-uy)
 
 ## Bio
 

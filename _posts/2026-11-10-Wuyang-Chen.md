@@ -3,7 +3,7 @@ layout: post
 title: "Wuyang Chen -- Autoformalize Everything: Verifiable Theorems, Agents, and Safety"
 ---
 
-{% include youtubePlayer.html yturl="" %}
+[CICS event page](https://www.cics.umass.edu/events/machine-learning-and-friends-lunch-wuyang-chen)
 
 ## Bio
 

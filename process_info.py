@@ -23,9 +23,7 @@ layout: post
 title: "%%SPEAKER%% -- %%TITLE%%"
 ---
 
-{% include youtubePlayer.html yturl="%%YTURL%%" %}
-
-## Bio
+%%LINKS%%## Bio
 
 %%BIO%%
 
@@ -36,10 +34,16 @@ title: "%%SPEAKER%% -- %%TITLE%%"
 
 def generate_post(talk):
 
+  links = []
+  if talk.get("event"):
+    links.append("[CICS event page](" + talk["event"] + ")")
+  if talk["video"]:
+    links.append('{% include youtubePlayer.html yturl="' + talk["video"] + '" %}')
+
   new_post = POST_TEMPLATE.replace(
                 "%%TITLE%%", talk["title"]).replace(
                 "%%SPEAKER%%", talk["speaker"]).replace(
-                "%%YTURL%%", talk["video"]).replace(
+                "%%LINKS%%", "".join(link + "\n\n" for link in links)).replace(
                 "%%BIO%%", talk["bio"]).replace(
                 "%%ABSTRACT%%", talk["abstract"])
 
@@ -105,6 +109,8 @@ def main():
   master_file, = sys.argv[1:]
 
   this_sem_dates = get_this_semester_dates()
+  with open("_data/cics_events.yml") as f:
+    events = yaml.safe_load(f) or {}
 
   this_semester = []
   archive = []
@@ -118,6 +124,9 @@ def main():
       #print(talk['speaker'])
       key = "".join(talk["speaker"].split())
       talk["key"] = key
+      event = events.get(talk["date"] + "-" + key)
+      if event:
+        talk["event"] = event
       keys.append(key)
 
       date_obj =  datetime.datetime.strptime(talk["date"], '%Y-%m-%d').date()

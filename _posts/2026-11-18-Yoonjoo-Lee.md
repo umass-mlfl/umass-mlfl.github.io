@@ -3,7 +3,7 @@ layout: post
 title: "Yoonjoo Lee -- Building AI to Augment Human Cognition"
 ---
 
-{% include youtubePlayer.html yturl="" %}
+[CICS event page](https://www.cics.umass.edu/events/machine-learning-and-friends-lunch-yoonjoo-lee)
 
 ## Bio
 

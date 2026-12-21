@@ -3,7 +3,7 @@ layout: post
 title: "Dylan Foster -- Understanding the foundation model pipeline: From imitation to exploration"
 ---
 
-{% include youtubePlayer.html yturl="" %}
+[CICS event page](https://www.cics.umass.edu/events/machine-learning-and-friends-lunch-dylan-foster)
 
 ## Bio
 

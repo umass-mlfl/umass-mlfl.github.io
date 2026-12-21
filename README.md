@@ -26,6 +26,10 @@ download the sheet as a TSV (File > Download > Tab-separated values (.tsv)). The
 
 and then commit and push. This script is compatible with Python 3.7.6.
 
+Keep the full `website_data.tsv` export in sync with the generated files, including past semesters.
+For a published CICS listing, add its URL to `_data/cics_events.yml` under `YYYY-MM-DD-FirstnameMiddleNameLastname` before running the script.
+The talk title links to the event on the schedule and in the archive. Leave the entry out if no listing is available.
+
 ## Speaker headshots
 
 Speaker headshots are stored in `assets/headshots/`. 

@@ -3,7 +3,7 @@ layout: post
 title: "Jacob Schreiber -- Modeling and design of DNA regulatory elements"
 ---
 
-{% include youtubePlayer.html yturl="" %}
+[CICS event page](https://www.cics.umass.edu/events/mlfl-jacob-schreiber)
 
 ## Bio
 
