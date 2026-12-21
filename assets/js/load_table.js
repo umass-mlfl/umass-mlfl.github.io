@@ -1,3 +1,9 @@
+function linkEvent(cell, title, talk) {
+    if (talk.event) {
+        $(cell).empty().append($('<a>').attr('href', talk.event).text(title));
+    }
+}
+
 function format(d) {
     return '<table cellpadding="5" cellspacing="0" border="0" style="padding-left:50px;">' +
         '<tr>' +
@@ -38,7 +44,8 @@ $(document).ready(function() {
             }
         }, {
             data: "title",
-            title: "Title"
+            title: "Title",
+            createdCell: linkEvent
         }, {
             data: "date",
             title: "Date"
@@ -121,7 +128,8 @@ $(document).ready(function() {
             }
         }, {
             data: "title",
-            title: "Title"
+            title: "Title",
+            createdCell: linkEvent
         }, {
             data: "area",
             title: "Research area"

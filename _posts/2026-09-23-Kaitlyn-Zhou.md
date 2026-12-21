@@ -3,7 +3,7 @@ layout: post
 title: "Kaitlyn Zhou -- Interactions in Human-AI Overreliance"
 ---
 
-{% include youtubePlayer.html yturl="" %}
+[CICS event page](https://www.cics.umass.edu/events/machine-learning-and-friends-lunch-kaitlyn-zhou)
 
 ## Bio
 

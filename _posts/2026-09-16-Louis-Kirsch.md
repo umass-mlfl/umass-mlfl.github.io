@@ -3,7 +3,7 @@ layout: post
 title: "Louis Kirsch -- Escape Velocity: Training AI Scientists that Train AI"
 ---
 
-{% include youtubePlayer.html yturl="" %}
+[CICS event page](https://www.cics.umass.edu/events/machine-learning-and-friends-lunch-louis-kirsch)
 
 ## Bio
 
